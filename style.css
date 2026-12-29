@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  /* Brand & Accents */
+  --color-primary: #FF6B4A;
+  --color-primary-hover: #E85A3A;
+  --color-secondary: #16A34A;
+  --color-youtube: #EF4444;
+  --color-star: #F59E0B;
+
+  /* Surfaces */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-pill: #F1F5F9;
+  --bg-tag-green: #DCFCE7;
+
+  /* Text */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+
+  /* Borders */
+  --border-default: #E2E8F0;
+  --border-subtle: #F1F5F9;
+}
