@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 :root {
@@ -25,7 +26,7 @@
 
   /* Borders */
   --border-default: #e2e8f0;
-  --border-subtle: #E2E8F0;
+  --border-subtle: #e2e8f0;
 
   /* Shadows */
   --shadow-header: 0 1px 3px rgba(15, 23, 42, 0.05);
@@ -36,7 +37,6 @@
 
 body {
   background-color: var(--bg-page);
-  font-family: "Plus Jakarta Sans", sans-serif;
 }
 header {
   width: 100%;
@@ -45,7 +45,7 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 0.6rem 3vw;
-  border-bottom: 3px solid var(--border-subtle);
+  border-bottom: 2px solid var(--border-subtle);
   box-shadow: var(--shadow-header);
 }
 
@@ -62,4 +62,85 @@ header {
   border: 2px solid var(--border-default);
   padding: 0.4rem 0.6rem;
   border-radius: 0.5rem;
+}
+
+.fav-container .fav-btn i {
+  color: red;
+}
+
+.search-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 2rem 0;
+  border-bottom: 2px solid var(--border-default);
+}
+
+.search-container {
+  width: 50%;
+  padding: 0.3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-surface);
+  border: 3px solid var(--border-default);
+  border-radius: 0.6rem;
+  box-shadow: var(--shadow-search);
+}
+
+.search-container .searchImg {
+  width: 1.4vw;
+  margin-inline: 0.4rem;
+}
+
+.search-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem 0.6rem;
+  background-color: #0f172a;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.search-btn img {
+  width: 1.4vw;
+}
+
+.tags-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tags-title {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.tag-btn {
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;
+  color: var(--text-primary);
+  background-color: var(--bg-pill);
+  padding: 0.2rem 0.5rem;
+  border: 2px solid var(--border-default);
+  border-radius: 1rem;
+  margin-left: 0.4rem;
 }
