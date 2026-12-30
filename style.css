@@ -1,29 +1,65 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 :root {
   /* Brand & Accents */
-  --color-primary: #FF6B4A;
-  --color-primary-hover: #E85A3A;
-  --color-secondary: #16A34A;
-  --color-youtube: #EF4444;
-  --color-star: #F59E0B;
+  --color-primary: #ff6b4a;
+  --color-primary-hover: #e85a3a;
+  --color-secondary: #16a34a;
+  --color-youtube: #ef4444;
+  --color-star: #f59e0b;
 
   /* Surfaces */
-  --bg-page: #F8FAFC;
-  --bg-surface: #FFFFFF;
-  --bg-pill: #F1F5F9;
-  --bg-tag-green: #DCFCE7;
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-pill: #f1f5f9;
+  --bg-tag-green: #dcfce7;
 
   /* Text */
-  --text-primary: #0F172A;
+  --text-primary: #0f172a;
   --text-secondary: #475569;
-  --text-muted: #94A3B8;
+  --text-muted: #94a3b8;
 
   /* Borders */
-  --border-default: #E2E8F0;
-  --border-subtle: #F1F5F9;
+  --border-default: #e2e8f0;
+  --border-subtle: #E2E8F0;
+
+  /* Shadows */
+  --shadow-header: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-search: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-card: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-aside: -4px 0 16px rgba(15, 23, 42, 0.06);
+}
+
+body {
+  background-color: var(--bg-page);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+header {
+  width: 100%;
+  background-color: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 3vw;
+  border-bottom: 3px solid var(--border-subtle);
+  box-shadow: var(--shadow-header);
+}
+
+.logo-container img {
+  width: min(10rem, 30vw);
+}
+
+.fav-container .fav-btn {
+  font-size: min(1rem, 3vw);
+  font-weight: 600;
+  color: var(--text-primary);
+  background-color: var(--bg-surface);
+  border: none;
+  border: 2px solid var(--border-default);
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.5rem;
 }
