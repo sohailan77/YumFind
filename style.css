@@ -40,6 +40,7 @@ body {
   height: 100vh;
   display: flex;
   flex-direction: column;
+  scroll-behavior: smooth;
 }
 header {
   width: 100%;
@@ -161,7 +162,7 @@ main {
 }
 
 .recipes-section {
-  width: 70%;
+  width: 75%;
 }
 
 .recipes-section .section-title {
@@ -178,7 +179,7 @@ main {
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  width: 30%;
+  width: 25%;
   height: 30rem;
   background: var(--bg-surface);
   box-shadow: var(--shadow-aside);
@@ -189,7 +190,7 @@ main {
 .favorites-container {
   display: flex;
   flex-direction: column;
-  padding: 1rem;
+  padding: 1rem 1rem 0 1rem;
   flex: 1;
   min-height: 0;
   width: 100%;
@@ -213,7 +214,7 @@ main {
 }
 
 .favorites-list {
-  padding: 1rem 0;
+  padding-top: 1rem;
   width: 100%;
   flex: 1;
   min-height: 0;
