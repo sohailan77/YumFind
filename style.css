@@ -169,7 +169,7 @@ main {
 }
 
 .recipes-section {
-  width: 75%;
+  width: 100%;
 }
 
 .recipes-section .section-title {
@@ -190,8 +190,9 @@ main {
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  width: 25%;
-  height: 30rem;
+  width: 50vmin;
+  min-height: 28rem;
+  max-height: 40rem;
   margin-top: 1.5rem;
   background: var(--bg-surface);
   box-shadow: var(--shadow-aside);
@@ -215,11 +216,11 @@ main {
   width: 100%;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.8rem;
+  margin-bottom: 1rem;
 }
 
 .sidebar-header h2 {
-  font-size: min(1rem, 3vw);
+  font-size: min(1rem, 3.2vw);
   color: var(--text-primary);
 }
 
@@ -229,8 +230,17 @@ main {
   color: var(--color-star);
 }
 
+.sidebar-header .close-sidebar-btn {
+  border: none;
+  background-color: var(--bg-surface);
+}
+
+.sidebar-header .close-sidebar-btn i {
+  font-size: min(1rem, 3vw);
+  color: var(--text-muted);
+}
+
 .favorites-list {
-  padding-top: 1rem;
   width: 100%;
   flex: 1;
   min-height: 0;
@@ -245,7 +255,7 @@ main {
 }
 
 .sidebar-footer h3 {
-  font-size: min(0.8rem, 2.8vw);
+  font-size: min(0.85rem, 2.8vw);
   color: var(--text-primary);
 }
 
