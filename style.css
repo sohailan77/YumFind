@@ -187,10 +187,14 @@ main {
 }
 
 .favorites-container {
+  display: flex;
+  flex-direction: column;
   padding: 1rem;
-  height: 100%;
+  flex: 1;
+  min-height: 0;
   width: 100%;
 }
+
 .sidebar-header {
   display: flex;
   width: 100%;
@@ -198,6 +202,7 @@ main {
   align-items: center;
   margin-bottom: 0.8rem;
 }
+
 .sidebar-header h2 {
   font-size: min(1rem, 3vw);
 }
@@ -209,8 +214,9 @@ main {
 
 .favorites-list {
   padding: 1rem 0;
-  height: 100%;
   width: 100%;
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
 }
 
