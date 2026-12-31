@@ -37,7 +37,7 @@
 
 body {
   background-color: var(--bg-page);
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   scroll-behavior: smooth;
@@ -156,6 +156,7 @@ main {
 
 .content-wrapper {
   padding: 1.5rem 3vw;
+  padding-top: 0;
   display: flex;
   flex: 1;
   min-height: 30rem;
@@ -167,10 +168,13 @@ main {
 
 .recipes-section .section-title {
   font-size: min(1rem, 3vw);
-  margin-bottom: 0.8rem;
+  padding: 1.5rem 0; 
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
 }
 
-.card-container {
+.cards-container {
   padding-right: 1.5rem;
 }
 
@@ -181,10 +185,13 @@ main {
   align-items: center;
   width: 25%;
   height: 30rem;
+  margin-top: 1.5rem;
   background: var(--bg-surface);
   box-shadow: var(--shadow-aside);
   border: 3px solid var(--border-default);
   border-radius: 0.6rem;
+  position: sticky;
+  top: 1.5rem;
 }
 
 .favorites-container {
