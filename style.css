@@ -40,8 +40,14 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+html,
+.favorites-list,
+.cards-container {
   scroll-behavior: smooth;
 }
+
 header {
   width: 100%;
   background-color: var(--bg-surface);
